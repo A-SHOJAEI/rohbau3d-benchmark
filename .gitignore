@@ -1,0 +1,34 @@
+# --- weights / checkpoints (host on HuggingFace, not GitHub) ---
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# --- arrays / caches ---
+*.npy
+*.npz
+*.pkl
+
+# --- data / runs / logs ---
+data/
+runs/
+logs/
+exp/
+ckpt/
+checkpoints/
+outputs/
+*.log
+*.out
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- os / editor ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
